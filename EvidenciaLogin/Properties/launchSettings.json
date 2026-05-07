@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "EvidenciaLogin (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "EvidenciaLogin (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
