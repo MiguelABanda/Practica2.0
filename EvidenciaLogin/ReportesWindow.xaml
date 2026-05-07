@@ -24,6 +24,7 @@
         </Grid.RowDefinitions>
 
         <TextBlock Text="REPORTES Y CONSULTAS" FontSize="28" FontWeight="Bold" Margin="0,0,0,20"/>
+        <TextBlock Text="HOLA PRUEBA" FontSize="28" FontWeight="Bold" Margin="0,0,0,20"/>
 
         
         <StackPanel Grid.Row="1" Orientation="Horizontal" Spacing="20" Margin="0,0,0,20">
